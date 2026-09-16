@@ -2,18 +2,21 @@
 title: "Nick's Selections"
 description: "Nick's track selections over the years"
 summary: "Nick's track selections over the years"
-date: 2026-09-02
+date: 2026-09-16
 image:  "/images/members/Nick.jpg"
 draft: false
 tags: ["nick"]
 categories: ["members"]
 ---
 ## All Nick's Shut Up & Listen Selections over the years
-### 365 tracks in total
+### 368 tracks in total
 <p align="center">{{% image src="/images/members/Nick.jpg" %}}</p>
 Nick's Top 5 most played artists are: Neil Young (12 plays), Nick Cave (10 plays), Bob Dylan (10 plays), Paul Kelly (9 plays) and Marlon Williams (7 plays).
  <table>
 <thead><tr><th>Artist</th><th>Title</th><th>Theme</th><th>Session</th></tr></thead><tbody>
+<tr><td>Jerry Garcia and David Grisman</td><td>The Thrill Is Gone</td><td>1. Band that came out of another earlier band</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>The Rolling Stones</td><td>Can't You Hear Me Knocking</td><td>2. Muso/ band who u really liked early albums, but disliked later albums (after direction, sound, popularity changes).</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>Amy Allison</td><td>Cheater's World</td><td>3. A favourite album that u have tried to impress on children, siblings, or partner but failed miserably.</td><td> Chris's Session - Sept 2026</td></tr>
 <tr><td>Pink Floyd</td><td><a href="https://www.youtube.com/watch?v=lE-cts4_3iU">Let There Be More Light</a></td><td>Track 1 - Opening Sequence</td><td> Bruce's Session - Jul 2026</td></tr>
 <tr><td>Ruben Blades</td><td><a href="https://www.youtube.com/watch?v=xwk5NAxk8Y4">In Salvador</a></td><td>Track 2 - Mid-Session Drift</td><td> Bruce's Session - Jul 2026</td></tr>
 <tr><td>Marlon Williams</td><td><a href="https://www.youtube.com/watch?v=aNLaNKnKBbc">Is Anything Wrong (Live at Auckland Town Hall)</a></td><td>Track 3 - Closing Arc</td><td> Bruce's Session - Jul 2026</td></tr>

@@ -2,20 +2,23 @@
 title: "Martin's Selections"
 description: "Martin's track selections over the years"
 summary: "Martin's track selections over the years"
-date: 2026-09-02
+date: 2026-09-16
 image:  "/images/members/Martin.jpg"
 draft: false
 tags: ["martin"]
 categories: ["members"]
 ---
 ## All Martin's Shut Up & Listen Selections over the years
-### 378 tracks in total
+### 381 tracks in total
 <p align="center">{{% image src="/images/members/Martin.jpg" %}}</p>
 Martin's Top 5 most played artists are: Steely Dan (13 plays), Scott Walker (7 plays), The Time Jumpers (7 plays), Mose Allison (6 plays) and Joe Jackson (5 plays).
  <table>
 <thead><tr><th>Artist</th><th>Title</th><th>Theme</th><th>Session</th></tr></thead><tbody>
-<tr><td>Joseph Keckler</td><td><a href="https://www.youtube.com/watch?v=rk5JnZJGVlI">Shroom Mania</a></td><td>Food</td><td> Martin's Session - Aug 2026</td></tr>
-<tr><td>Joker's Republic</td><td><a href="https://www.youtube.com/watch?v=hkuMafZzONY">Gin And Tonic</a></td><td>Drink</td><td> Martin's Session - Aug 2026</td></tr>
+<tr><td>Atomic Habitz</td><td>Red Hot Mama</td><td>1. Band that came out of another earlier band</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>The Beatles</td><td>Doctor Robert</td><td>2. Muso/ band who u really liked early albums, but disliked later albums (after direction, sound, popularity changes).</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>The Marcus King Band</td><td>No Decency</td><td>3. A favourite album that u have tried to impress on children, siblings, or partner but failed miserably.</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>Joseph Keckler</td><td><a href="https://www.youtube.com/watch?v=rk5JnZJGVlI">Shroom Mania</a></td><td>Track 1 - Food</td><td> Martin's Session - Aug 2026</td></tr>
+<tr><td>Joker's Republic</td><td><a href="https://www.youtube.com/watch?v=hkuMafZzONY">Gin And Tonic</a></td><td>Track 2 - Drink</td><td> Martin's Session - Aug 2026</td></tr>
 <tr><td>Jim Kweskin</td><td><a href="https://www.youtube.com/watch?v=IR8d2w5aG3M">When I Was a Cowboy (Western Plains)</a></td><td>Track 1 - Opening Sequence</td><td> Bruce's Session - Jul 2026</td></tr>
 <tr><td>Joe Cocker</td><td><a href="https://www.youtube.com/watch?v=IJIcY1ciKm0">Guilty</a></td><td>Track 2 - Mid-Session Drift</td><td> Bruce's Session - Jul 2026</td></tr>
 <tr><td>Champion Jack Dupree</td><td><a href="https://www.youtube.com/watch?v=4GMQmsO3L5g">Walking The Blues</a></td><td>Track 3 - Closing Arc</td><td> Bruce's Session - Jul 2026</td></tr>

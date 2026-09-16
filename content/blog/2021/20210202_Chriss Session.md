@@ -6,7 +6,7 @@ image: "/images/post/20210202_IMG_0643.JPG"
 date: 2021-02-02T00:00:00.0000000
 draft: false
 author: "David"
-tags: ["chrisssession","frankzappa","pinkfloyd","paulkelly","themagneticfields","superfurryanimals","yes","thebooks","tortoise","dudleybenson","raywoolf","jakobdylan","zoot","theshotband","pedrothelion","darrenwatson","michaelcooper","youngmarblegiants","theillustriousblacks","youtube"]
+tags: ["chrisssession","frankzappa","pinkfloyd","paulkelly","themagneticfields","yes","superfurryanimals","thebooks","tortoise","dudleybenson","raywoolf","jakobdylan","zoot","theshotband","pedrothelion","darrenwatson","michaelcooper","youngmarblegiants","theillustriousblacks","youtube"]
 categories: ["Gatherings"]
 ---
 > The themes were: _Ordinary, Arty Farty, Witty_

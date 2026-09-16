@@ -2,20 +2,23 @@
 title: "Richard's Selections"
 description: "Richard's track selections over the years"
 summary: "Richard's track selections over the years"
-date: 2026-09-02
+date: 2026-09-16
 image:  "/images/members/Richard.jpg"
 draft: false
 tags: ["richard"]
 categories: ["members"]
 ---
 ## All Richard's Shut Up & Listen Selections over the years
-### 381 tracks in total
+### 384 tracks in total
 <p align="center">{{% image src="/images/members/Richard.jpg" %}}</p>
 Richard's Top 5 most played artists are: Frank Zappa (14 plays), The Beatles (14 plays), Bruce Springsteen (14 plays), James Taylor (10 plays) and Led Zeppelin (10 plays).
  <table>
 <thead><tr><th>Artist</th><th>Title</th><th>Theme</th><th>Session</th></tr></thead><tbody>
-<tr><td>Frank Zappa</td><td><a href="https://www.youtube.com/watch?v=6-cST46oFU4">200 Years Old</a></td><td>Food</td><td> Martin's Session - Aug 2026</td></tr>
-<tr><td>Blackberry Smoke ft. George Jones and Jamey Johnson</td><td><a href="https://www.youtube.com/watch?v=ahQbT0deR9U">Yesterday's Wine</a></td><td>Drink</td><td> Martin's Session - Aug 2026</td></tr>
+<tr><td>Crosby, Stills, Nash and Young</td><td>Country Girl: A. Whiskey Boot Hill / B. Down, Down, Down / C. 'Country Girl' (I Think You're Pretty)</td><td>1. Band that came out of another earlier band</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>Cat Stevens</td><td>Morning Has Broken</td><td>2. Muso/ band who u really liked early albums, but disliked later albums (after direction, sound, popularity changes).</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>Mudvayne</td><td>Death Blooms</td><td>3. A favourite album that u have tried to impress on children, siblings, or partner but failed miserably.</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>Frank Zappa</td><td><a href="https://www.youtube.com/watch?v=6-cST46oFU4">200 Years Old</a></td><td>Track 1 - Food</td><td> Martin's Session - Aug 2026</td></tr>
+<tr><td>Blackberry Smoke ft. George Jones and Jamey Johnson</td><td><a href="https://www.youtube.com/watch?v=ahQbT0deR9U">Yesterday's Wine</a></td><td>Track 2 - Drink</td><td> Martin's Session - Aug 2026</td></tr>
 <tr><td>Jade Warrior</td><td><a href="https://www.youtube.com/watch?v=XHb_6c3I7zI">A Winter's Tale</a></td><td>Track 1 - Opening Sequence</td><td> Bruce's Session - Jul 2026</td></tr>
 <tr><td>Larry McNeely</td><td><a href="https://www.youtube.com/watch?v=ts0eBPpkNAo">Honeysuckle (feat. Geoff Levin and Jack Skinner)</a></td><td>Track 2 - Mid-Session Drift</td><td> Bruce's Session - Jul 2026</td></tr>
 <tr><td>Kacey Musgraves</td><td><a href="https://www.youtube.com/watch?v=70aLHx3L-7E">Middle of Nowhere</a></td><td>Track 3 - Closing Arc</td><td> Bruce's Session - Jul 2026</td></tr>

@@ -2,31 +2,52 @@
 title: "Everyone's Selections"
 description: "All track selections over the years"
 summary: "All track selections over the years"
-date: 2026-09-02
+date: 2026-09-16
 image:  "/images/members/1730523760270.png"
 draft: false
 categories: ["members"]
 ---
 ## All Shut Up & Listen Selections over the years
-### 2820 tracks in total
+### 2841 tracks in total
 <p align="center">{{% image src="/images/members/1730523760270.png" %}}</p>
-Top 5 most played artists are: The Beatles (27 plays), David Bowie (20 plays), Neil Young (20 plays), Bob Dylan (19 plays) and Bruce Springsteen (18 plays).
+Top 5 most played artists are: The Beatles (28 plays), David Bowie (20 plays), Neil Young (20 plays), Bob Dylan (19 plays) and Bruce Springsteen (18 plays).
  <table>
 <thead><tr><th>Artist</th><th>Title</th><th>Theme</th><th>Session</th></tr></thead><tbody>
-<tr><td>Beck</td><td><a href="https://www.youtube.com/watch?v=zVay-RfNGv8">Beercan</a></td><td>Drink</td><td> Martin's Session - Aug 2026</td></tr>
-<tr><td>Blackberry Smoke ft. George Jones and Jamey Johnson</td><td><a href="https://www.youtube.com/watch?v=ahQbT0deR9U">Yesterday's Wine</a></td><td>Drink</td><td> Martin's Session - Aug 2026</td></tr>
-<tr><td>Cibo Matto</td><td><a href="https://www.youtube.com/watch?v=EN9auBn6Jys">Sugar Water</a></td><td>Drink</td><td> Martin's Session - Aug 2026</td></tr>
-<tr><td>Eric Burdon and War</td><td><a href="https://www.youtube.com/watch?v=4-Xs7NK-7B8">Spill the Wine</a></td><td>Food</td><td> Martin's Session - Aug 2026</td></tr>
-<tr><td>Fiona Apple</td><td><a href="https://www.youtube.com/watch?v=FFOzayDpWoI">Criminal</a></td><td>Food</td><td> Martin's Session - Aug 2026</td></tr>
-<tr><td>Frank Zappa</td><td><a href="https://www.youtube.com/watch?v=6-cST46oFU4">200 Years Old</a></td><td>Food</td><td> Martin's Session - Aug 2026</td></tr>
-<tr><td>Joker's Republic</td><td><a href="https://www.youtube.com/watch?v=hkuMafZzONY">Gin And Tonic</a></td><td>Drink</td><td> Martin's Session - Aug 2026</td></tr>
-<tr><td>Joseph Keckler</td><td><a href="https://www.youtube.com/watch?v=rk5JnZJGVlI">Shroom Mania</a></td><td>Food</td><td> Martin's Session - Aug 2026</td></tr>
-<tr><td>Oscar Peterson and Oliver Jones</td><td><a href="https://www.youtube.com/watch?v=4QELTPwVNzg">Hymn to Freedom</a></td><td>Drink</td><td> Martin's Session - Aug 2026</td></tr>
-<tr><td>Punch Brothers</td><td><a href="https://www.youtube.com/watch?v=lLdtEiUKDig">Julep</a></td><td>Drink</td><td> Martin's Session - Aug 2026</td></tr>
-<tr><td>Robert Wyatt</td><td><a href="https://www.youtube.com/watch?v=MqgWkbF5NTI">Soup Song</a></td><td>Food</td><td> Martin's Session - Aug 2026</td></tr>
-<tr><td>Sean Rowe</td><td><a href="https://www.youtube.com/watch?v=tTCdzr6q2mE">Honey in the Morning</a></td><td>Drink</td><td> Martin's Session - Aug 2026</td></tr>
-<tr><td>Trio Mediæval, Arve Henriksen and the Australian Chamber Orchestra</td><td><a href="https://www.youtube.com/watch?v=6cqi6aK5NVM">Rosa Rorans Bonitatem</a></td><td>Food</td><td> Martin's Session - Aug 2026</td></tr>
-<tr><td>Van Morrison</td><td><a href="https://www.youtube.com/watch?v=hco9bCh7Nes">Tupelo Honey</a></td><td>Food</td><td> Martin's Session - Aug 2026</td></tr>
+<tr><td>Amy Allison</td><td>Cheater's World</td><td>3. A favourite album that u have tried to impress on children, siblings, or partner but failed miserably.</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>Atomic Habitz</td><td>Red Hot Mama</td><td>1. Band that came out of another earlier band</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>Ben Harper</td><td>Don't Take That Attitude to Your Grave</td><td>2. Muso/ band who u really liked early albums, but disliked later albums (after direction, sound, popularity changes).</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>Cat Stevens</td><td>Morning Has Broken</td><td>2. Muso/ band who u really liked early albums, but disliked later albums (after direction, sound, popularity changes).</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>Crosby, Stills, Nash and Young</td><td>Country Girl: A. Whiskey Boot Hill / B. Down, Down, Down / C. 'Country Girl' (I Think You're Pretty)</td><td>1. Band that came out of another earlier band</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>Hot Tuna</td><td>Water Song</td><td>1. Band that came out of another earlier band</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>Jerry Garcia and David Grisman</td><td>The Thrill Is Gone</td><td>1. Band that came out of another earlier band</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>Joe Henry</td><td>Flag</td><td>3. A favourite album that u have tried to impress on children, siblings, or partner but failed miserably.</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>Jonathan Wilson</td><td>Desert Raven</td><td>2. Muso/ band who u really liked early albums, but disliked later albums (after direction, sound, popularity changes).</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>Mike Oldfield</td><td>Ommadawn, Pt. 2 / On Horseback (2010 Mix)</td><td>3. A favourite album that u have tried to impress on children, siblings, or partner but failed miserably.</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>Mudvayne</td><td>Death Blooms</td><td>3. A favourite album that u have tried to impress on children, siblings, or partner but failed miserably.</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>Pavement</td><td>Grave Architecture</td><td>1. Band that came out of another earlier band</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>Son Volt</td><td>Caryatid Easy</td><td>1. Band that came out of another earlier band</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>The Beatles</td><td>Doctor Robert</td><td>2. Muso/ band who u really liked early albums, but disliked later albums (after direction, sound, popularity changes).</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>The Magnetic Fields</td><td>Is This What They Used to Call Love</td><td>3. A favourite album that u have tried to impress on children, siblings, or partner but failed miserably.</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>The Marcus King Band</td><td>No Decency</td><td>3. A favourite album that u have tried to impress on children, siblings, or partner but failed miserably.</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>The Rolling Stones</td><td>Can't You Hear Me Knocking</td><td>2. Muso/ band who u really liked early albums, but disliked later albums (after direction, sound, popularity changes).</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>The Rolling Stones</td><td>In The Stars</td><td>2. Muso/ band who u really liked early albums, but disliked later albums (after direction, sound, popularity changes).</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>UB40</td><td>Food For Thought</td><td>2. Muso/ band who u really liked early albums, but disliked later albums (after direction, sound, popularity changes).</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>Wilco</td><td>Impossible Germany</td><td>1. Band that came out of another earlier band</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>Yes</td><td>Soon</td><td>3. A favourite album that u have tried to impress on children, siblings, or partner but failed miserably.</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>Beck</td><td><a href="https://www.youtube.com/watch?v=zVay-RfNGv8">Beercan</a></td><td>Track 2 - Drink</td><td> Martin's Session - Aug 2026</td></tr>
+<tr><td>Blackberry Smoke ft. George Jones and Jamey Johnson</td><td><a href="https://www.youtube.com/watch?v=ahQbT0deR9U">Yesterday's Wine</a></td><td>Track 2 - Drink</td><td> Martin's Session - Aug 2026</td></tr>
+<tr><td>Cibo Matto</td><td><a href="https://www.youtube.com/watch?v=EN9auBn6Jys">Sugar Water</a></td><td>Track 2 - Drink</td><td> Martin's Session - Aug 2026</td></tr>
+<tr><td>Eric Burdon and War</td><td><a href="https://www.youtube.com/watch?v=4-Xs7NK-7B8">Spill the Wine</a></td><td>Track 1 - Food</td><td> Martin's Session - Aug 2026</td></tr>
+<tr><td>Fiona Apple</td><td><a href="https://www.youtube.com/watch?v=FFOzayDpWoI">Criminal</a></td><td>Track 1 - Food</td><td> Martin's Session - Aug 2026</td></tr>
+<tr><td>Frank Zappa</td><td><a href="https://www.youtube.com/watch?v=6-cST46oFU4">200 Years Old</a></td><td>Track 1 - Food</td><td> Martin's Session - Aug 2026</td></tr>
+<tr><td>Joker's Republic</td><td><a href="https://www.youtube.com/watch?v=hkuMafZzONY">Gin And Tonic</a></td><td>Track 2 - Drink</td><td> Martin's Session - Aug 2026</td></tr>
+<tr><td>Joseph Keckler</td><td><a href="https://www.youtube.com/watch?v=rk5JnZJGVlI">Shroom Mania</a></td><td>Track 1 - Food</td><td> Martin's Session - Aug 2026</td></tr>
+<tr><td>Oscar Peterson and Oliver Jones</td><td><a href="https://www.youtube.com/watch?v=4QELTPwVNzg">Hymn to Freedom</a></td><td>Track 2 - Drink</td><td> Martin's Session - Aug 2026</td></tr>
+<tr><td>Punch Brothers</td><td><a href="https://www.youtube.com/watch?v=lLdtEiUKDig">Julep</a></td><td>Track 2 - Drink</td><td> Martin's Session - Aug 2026</td></tr>
+<tr><td>Robert Wyatt</td><td><a href="https://www.youtube.com/watch?v=MqgWkbF5NTI">Soup Song</a></td><td>Track 1 - Food</td><td> Martin's Session - Aug 2026</td></tr>
+<tr><td>Sean Rowe</td><td><a href="https://www.youtube.com/watch?v=tTCdzr6q2mE">Honey in the Morning</a></td><td>Track 2 - Drink</td><td> Martin's Session - Aug 2026</td></tr>
+<tr><td>Trio Mediæval, Arve Henriksen and the Australian Chamber Orchestra</td><td><a href="https://www.youtube.com/watch?v=6cqi6aK5NVM">Rosa Rorans Bonitatem</a></td><td>Track 1 - Food</td><td> Martin's Session - Aug 2026</td></tr>
+<tr><td>Van Morrison</td><td><a href="https://www.youtube.com/watch?v=hco9bCh7Nes">Tupelo Honey</a></td><td>Track 1 - Food</td><td> Martin's Session - Aug 2026</td></tr>
 <tr><td>Aldous Harding</td><td><a href="https://www.youtube.com/watch?v=vyKaSM1FJ8w">One Stop</a></td><td>Track 3 - Closing Arc</td><td> Bruce's Session - Jul 2026</td></tr>
 <tr><td>Bill Callahan</td><td><a href="https://www.youtube.com/watch?v=6gSveB1tLT8">Pathol O.G.</a></td><td>Track 3 - Closing Arc</td><td> Bruce's Session - Jul 2026</td></tr>
 <tr><td>Champion Jack Dupree</td><td><a href="https://www.youtube.com/watch?v=4GMQmsO3L5g">Walking The Blues</a></td><td>Track 3 - Closing Arc</td><td> Bruce's Session - Jul 2026</td></tr>

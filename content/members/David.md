@@ -2,20 +2,23 @@
 title: "David's Selections"
 description: "David's track selections over the years"
 summary: "David's track selections over the years"
-date: 2026-09-02
+date: 2026-09-16
 image:  "/images/members/David.jpg"
 draft: false
 tags: ["david"]
 categories: ["members"]
 ---
 ## All David's Shut Up & Listen Selections over the years
-### 400 tracks in total
+### 403 tracks in total
 <p align="center">{{% image src="/images/members/David.jpg" %}}</p>
 David's Top 5 most played artists are: David Bowie (6 plays), The Who (5 plays), Steven Wilson (4 plays), Serge Gainsbourg (4 plays) and The Stooges (4 plays).
  <table>
 <thead><tr><th>Artist</th><th>Title</th><th>Theme</th><th>Session</th></tr></thead><tbody>
-<tr><td>Eric Burdon and War</td><td><a href="https://www.youtube.com/watch?v=4-Xs7NK-7B8">Spill the Wine</a></td><td>Food</td><td> Martin's Session - Aug 2026</td></tr>
-<tr><td>Cibo Matto</td><td><a href="https://www.youtube.com/watch?v=EN9auBn6Jys">Sugar Water</a></td><td>Drink</td><td> Martin's Session - Aug 2026</td></tr>
+<tr><td>Wilco</td><td>Impossible Germany</td><td>1. Band that came out of another earlier band</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>The Rolling Stones</td><td>In The Stars</td><td>2. Muso/ band who u really liked early albums, but disliked later albums (after direction, sound, popularity changes).</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>Yes</td><td>Soon</td><td>3. A favourite album that u have tried to impress on children, siblings, or partner but failed miserably.</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>Eric Burdon and War</td><td><a href="https://www.youtube.com/watch?v=4-Xs7NK-7B8">Spill the Wine</a></td><td>Track 1 - Food</td><td> Martin's Session - Aug 2026</td></tr>
+<tr><td>Cibo Matto</td><td><a href="https://www.youtube.com/watch?v=EN9auBn6Jys">Sugar Water</a></td><td>Track 2 - Drink</td><td> Martin's Session - Aug 2026</td></tr>
 <tr><td>Thin Lizzy</td><td><a href="https://www.youtube.com/watch?v=Q61q458T92w">Cowboy Song</a></td><td>Track 1 - Opening Sequence</td><td> Bruce's Session - Jul 2026</td></tr>
 <tr><td>The Stranglers</td><td><a href="https://www.youtube.com/watch?v=9m9m5-n-aP8">The European Female (In Celebration Of)</a></td><td>Track 2 - Mid-Session Drift</td><td> Bruce's Session - Jul 2026</td></tr>
 <tr><td>The Claypool Lennon Delirium</td><td><a href="https://www.youtube.com/watch?v=ISd5whqq8kQ">Meat Machines</a></td><td>Track 3 - Closing Arc</td><td> Bruce's Session - Jul 2026</td></tr>
