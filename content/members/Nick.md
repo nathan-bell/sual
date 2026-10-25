@@ -2,21 +2,25 @@
 title: "Nick's Selections"
 description: "Nick's track selections over the years"
 summary: "Nick's track selections over the years"
-date: 2026-09-16
+date: 2026-10-26
 image:  "/images/members/Nick.jpg"
 draft: false
 tags: ["nick"]
 categories: ["members"]
 ---
 ## All Nick's Shut Up & Listen Selections over the years
-### 368 tracks in total
+### 372 tracks in total
 <p align="center">{{% image src="/images/members/Nick.jpg" %}}</p>
 Nick's Top 5 most played artists are: Neil Young (12 plays), Nick Cave (10 plays), Bob Dylan (10 plays), Paul Kelly (9 plays) and Marlon Williams (7 plays).
  <table>
 <thead><tr><th>Artist</th><th>Title</th><th>Theme</th><th>Session</th></tr></thead><tbody>
-<tr><td>Jerry Garcia and David Grisman</td><td>The Thrill Is Gone</td><td>1. Band that came out of another earlier band</td><td> Chris's Session - Sept 2026</td></tr>
-<tr><td>The Rolling Stones</td><td>Can't You Hear Me Knocking</td><td>2. Muso/ band who u really liked early albums, but disliked later albums (after direction, sound, popularity changes).</td><td> Chris's Session - Sept 2026</td></tr>
-<tr><td>Amy Allison</td><td>Cheater's World</td><td>3. A favourite album that u have tried to impress on children, siblings, or partner but failed miserably.</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>Gillian Welch & David Rawlings</td><td>Empty Trainload Of Sky</td><td>You know the drill. 1x15 minute song. 2 x 7.5 minute songs. 3 x 5 minute songs. 5 x 3 minute songs. 15 x 1 minute songs OR any other configuration to suit your choices. Strict MAXIMUM 15 minute per SU&L member rule applies. 🟨 & 🟥 Card penalties apply</td><td> October Session - Oct 2026's Session - Oct 2026</td></tr>
+<tr><td>Steely Dan</td><td>Kid Charlemagne</td><td>You know the drill. 1x15 minute song. 2 x 7.5 minute songs. 3 x 5 minute songs. 5 x 3 minute songs. 15 x 1 minute songs OR any other configuration to suit your choices. Strict MAXIMUM 15 minute per SU&L member rule applies. 🟨 & 🟥 Card penalties apply</td><td> October Session - Oct 2026's Session - Oct 2026</td></tr>
+<tr><td>Kate Bush</td><td>King of the Mountain</td><td>You know the drill. 1x15 minute song. 2 x 7.5 minute songs. 3 x 5 minute songs. 5 x 3 minute songs. 15 x 1 minute songs OR any other configuration to suit your choices. Strict MAXIMUM 15 minute per SU&L member rule applies. 🟨 & 🟥 Card penalties apply</td><td> October Session - Oct 2026's Session - Oct 2026</td></tr>
+<tr><td>Phil Broadhurst</td><td>Five for Two</td><td>You know the drill. 1x15 minute song. 2 x 7.5 minute songs. 3 x 5 minute songs. 5 x 3 minute songs. 15 x 1 minute songs OR any other configuration to suit your choices. Strict MAXIMUM 15 minute per SU&L member rule applies. 🟨 & 🟥 Card penalties apply</td><td> October Session - Oct 2026's Session - Oct 2026</td></tr>
+<tr><td>Jerry Garcia and David Grisman</td><td><a href="https://www.youtube.com/watch?v=C56KoGpf2P0">The Thrill Is Gone</a></td><td>1. Band that came out of another earlier band</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>The Rolling Stones</td><td><a href="https://www.youtube.com/watch?v=nkQ0LhcTNsY">Can't You Hear Me Knocking</a></td><td>2. Muso/ band who u really liked early albums, but disliked later albums (after direction, sound, popularity changes).</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>Amy Allison</td><td><a href="https://www.youtube.com/watch?v=CJJITfF0Sgg">Cheater's World</a></td><td>3. A favourite album that u have tried to impress on children, siblings, or partner but failed miserably.</td><td> Chris's Session - Sept 2026</td></tr>
 <tr><td>Pink Floyd</td><td><a href="https://www.youtube.com/watch?v=lE-cts4_3iU">Let There Be More Light</a></td><td>Track 1 - Opening Sequence</td><td> Bruce's Session - Jul 2026</td></tr>
 <tr><td>Ruben Blades</td><td><a href="https://www.youtube.com/watch?v=xwk5NAxk8Y4">In Salvador</a></td><td>Track 2 - Mid-Session Drift</td><td> Bruce's Session - Jul 2026</td></tr>
 <tr><td>Marlon Williams</td><td><a href="https://www.youtube.com/watch?v=aNLaNKnKBbc">Is Anything Wrong (Live at Auckland Town Hall)</a></td><td>Track 3 - Closing Arc</td><td> Bruce's Session - Jul 2026</td></tr>

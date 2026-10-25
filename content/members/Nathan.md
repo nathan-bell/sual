@@ -2,21 +2,23 @@
 title: "Nathan's Selections"
 description: "Nathan's track selections over the years"
 summary: "Nathan's track selections over the years"
-date: 2026-09-16
+date: 2026-10-26
 image:  "/images/members/Nathan.jpg"
 draft: false
 tags: ["nathan"]
 categories: ["members"]
 ---
 ## All Nathan's Shut Up & Listen Selections over the years
-### 381 tracks in total
+### 383 tracks in total
 <p align="center">{{% image src="/images/members/Nathan.jpg" %}}</p>
 Nathan's Top 5 most played artists are: The Magnetic Fields (13 plays), Ween (9 plays), Nick Cave (7 plays), Tom Waits (7 plays) and Neil Young (6 plays).
  <table>
 <thead><tr><th>Artist</th><th>Title</th><th>Theme</th><th>Session</th></tr></thead><tbody>
-<tr><td>Pavement</td><td>Grave Architecture</td><td>1. Band that came out of another earlier band</td><td> Chris's Session - Sept 2026</td></tr>
-<tr><td>Ben Harper</td><td>Don't Take That Attitude to Your Grave</td><td>2. Muso/ band who u really liked early albums, but disliked later albums (after direction, sound, popularity changes).</td><td> Chris's Session - Sept 2026</td></tr>
-<tr><td>The Magnetic Fields</td><td>Is This What They Used to Call Love</td><td>3. A favourite album that u have tried to impress on children, siblings, or partner but failed miserably.</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>Dr. Dog</td><td>We All Belong</td><td>You know the drill. 1x15 minute song. 2 x 7.5 minute songs. 3 x 5 minute songs. 5 x 3 minute songs. 15 x 1 minute songs OR any other configuration to suit your choices. Strict MAXIMUM 15 minute per SU&L member rule applies. 🟨 & 🟥 Card penalties apply</td><td> October Session - Oct 2026's Session - Oct 2026</td></tr>
+<tr><td>Mercury Rev</td><td>Hercules</td><td>You know the drill. 1x15 minute song. 2 x 7.5 minute songs. 3 x 5 minute songs. 5 x 3 minute songs. 15 x 1 minute songs OR any other configuration to suit your choices. Strict MAXIMUM 15 minute per SU&L member rule applies. 🟨 & 🟥 Card penalties apply</td><td> October Session - Oct 2026's Session - Oct 2026</td></tr>
+<tr><td>Pavement</td><td><a href="https://www.youtube.com/watch?v=_HvQnuQsYak">Grave Architecture</a></td><td>1. Band that came out of another earlier band</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>Ben Harper</td><td><a href="https://www.youtube.com/watch?v=CD6XeLu7f4Q">Don't Take That Attitude to Your Grave</a></td><td>2. Muso/ band who u really liked early albums, but disliked later albums (after direction, sound, popularity changes).</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>The Magnetic Fields</td><td><a href="https://www.youtube.com/watch?v=Rklop4tLnOU">Is This What They Used to Call Love</a></td><td>3. A favourite album that u have tried to impress on children, siblings, or partner but failed miserably.</td><td> Chris's Session - Sept 2026</td></tr>
 <tr><td>Robert Wyatt</td><td><a href="https://www.youtube.com/watch?v=MqgWkbF5NTI">Soup Song</a></td><td>Track 1 - Food</td><td> Martin's Session - Aug 2026</td></tr>
 <tr><td>Beck</td><td><a href="https://www.youtube.com/watch?v=zVay-RfNGv8">Beercan</a></td><td>Track 2 - Drink</td><td> Martin's Session - Aug 2026</td></tr>
 <tr><td>Jurassic 5</td><td><a href="https://www.youtube.com/watch?v=loFGGrdJpfs">The Influence</a></td><td>Track 1 - Opening Sequence</td><td> Bruce's Session - Jul 2026</td></tr>

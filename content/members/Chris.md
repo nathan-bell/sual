@@ -2,21 +2,24 @@
 title: "Chris's Selections"
 description: "Chris's track selections over the years"
 summary: "Chris's track selections over the years"
-date: 2026-09-16
+date: 2026-10-26
 image:  "/images/members/Chris.jpg"
 draft: false
 tags: ["chris"]
 categories: ["members"]
 ---
 ## All Chris's Shut Up & Listen Selections over the years
-### 383 tracks in total
+### 386 tracks in total
 <p align="center">{{% image src="/images/members/Chris.jpg" %}}</p>
 Chris's Top 5 most played artists are: Boz Scaggs (7 plays), Jimi Hendrix (6 plays), John Hiatt (6 plays), Joni Mitchell (5 plays) and Eilen Jewell (5 plays).
  <table>
 <thead><tr><th>Artist</th><th>Title</th><th>Theme</th><th>Session</th></tr></thead><tbody>
-<tr><td>Hot Tuna</td><td>Water Song</td><td>1. Band that came out of another earlier band</td><td> Chris's Session - Sept 2026</td></tr>
-<tr><td>Jonathan Wilson</td><td>Desert Raven</td><td>2. Muso/ band who u really liked early albums, but disliked later albums (after direction, sound, popularity changes).</td><td> Chris's Session - Sept 2026</td></tr>
-<tr><td>Joe Henry</td><td>Flag</td><td>3. A favourite album that u have tried to impress on children, siblings, or partner but failed miserably.</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>Oliver Nelson</td><td>Teenie's Blues</td><td>You know the drill. 1x15 minute song. 2 x 7.5 minute songs. 3 x 5 minute songs. 5 x 3 minute songs. 15 x 1 minute songs OR any other configuration to suit your choices. Strict MAXIMUM 15 minute per SU&L member rule applies. 🟨 & 🟥 Card penalties apply</td><td> October Session - Oct 2026's Session - Oct 2026</td></tr>
+<tr><td>The White Stripes</td><td>The Nurse</td><td>You know the drill. 1x15 minute song. 2 x 7.5 minute songs. 3 x 5 minute songs. 5 x 3 minute songs. 15 x 1 minute songs OR any other configuration to suit your choices. Strict MAXIMUM 15 minute per SU&L member rule applies. 🟨 & 🟥 Card penalties apply</td><td> October Session - Oct 2026's Session - Oct 2026</td></tr>
+<tr><td>Paul Cocker, Yehudi Menuhin, Camerata Lysy Gstaad & Alberto Lysy</td><td>The Four Seasons, Concerto No. 1 in E (La primavera / Spring) RV269 (Op. 8 No. 1): II. Largo</td><td>You know the drill. 1x15 minute song. 2 x 7.5 minute songs. 3 x 5 minute songs. 5 x 3 minute songs. 15 x 1 minute songs OR any other configuration to suit your choices. Strict MAXIMUM 15 minute per SU&L member rule applies. 🟨 & 🟥 Card penalties apply</td><td> October Session - Oct 2026's Session - Oct 2026</td></tr>
+<tr><td>Hot Tuna</td><td><a href="https://www.youtube.com/watch?v=8DkAvmqj8AY">Water Song</a></td><td>1. Band that came out of another earlier band</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>Jonathan Wilson</td><td><a href="https://www.youtube.com/watch?v=-hYiY1vOOVw">Desert Raven</a></td><td>2. Muso/ band who u really liked early albums, but disliked later albums (after direction, sound, popularity changes).</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>Joe Henry</td><td><a href="https://www.youtube.com/watch?v=IdTFtr08iwQ">Flag</a></td><td>3. A favourite album that u have tried to impress on children, siblings, or partner but failed miserably.</td><td> Chris's Session - Sept 2026</td></tr>
 <tr><td>Human Instinct</td><td><a href="https://www.youtube.com/watch?v=xVnsFjW5blc">You Really Got Me</a></td><td>Track 1 - Opening Sequence</td><td> Bruce's Session - Jul 2026</td></tr>
 <tr><td>The Beatles</td><td><a href="https://www.youtube.com/watch?v=Sxpissu4gTk">Because</a></td><td>Track 2 - Mid-Session Drift</td><td> Bruce's Session - Jul 2026</td></tr>
 <tr><td>Tinsley Ellis</td><td><a href="https://www.youtube.com/watch?v=0uMYeNU2MaQ">Hoodoo Woman</a></td><td>Track 3 - Closing Arc</td><td> Bruce's Session - Jul 2026</td></tr>

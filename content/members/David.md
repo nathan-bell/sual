@@ -2,21 +2,24 @@
 title: "David's Selections"
 description: "David's track selections over the years"
 summary: "David's track selections over the years"
-date: 2026-09-16
+date: 2026-10-26
 image:  "/images/members/David.jpg"
 draft: false
 tags: ["david"]
 categories: ["members"]
 ---
 ## All David's Shut Up & Listen Selections over the years
-### 403 tracks in total
+### 406 tracks in total
 <p align="center">{{% image src="/images/members/David.jpg" %}}</p>
 David's Top 5 most played artists are: David Bowie (6 plays), The Who (5 plays), Steven Wilson (4 plays), Serge Gainsbourg (4 plays) and The Stooges (4 plays).
  <table>
 <thead><tr><th>Artist</th><th>Title</th><th>Theme</th><th>Session</th></tr></thead><tbody>
-<tr><td>Wilco</td><td>Impossible Germany</td><td>1. Band that came out of another earlier band</td><td> Chris's Session - Sept 2026</td></tr>
-<tr><td>The Rolling Stones</td><td>In The Stars</td><td>2. Muso/ band who u really liked early albums, but disliked later albums (after direction, sound, popularity changes).</td><td> Chris's Session - Sept 2026</td></tr>
-<tr><td>Yes</td><td>Soon</td><td>3. A favourite album that u have tried to impress on children, siblings, or partner but failed miserably.</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>Ezra Collective & Lila Iké</td><td>Well Organised</td><td>You know the drill. 1x15 minute song. 2 x 7.5 minute songs. 3 x 5 minute songs. 5 x 3 minute songs. 15 x 1 minute songs OR any other configuration to suit your choices. Strict MAXIMUM 15 minute per SU&L member rule applies. 🟨 & 🟥 Card penalties apply</td><td> October Session - Oct 2026's Session - Oct 2026</td></tr>
+<tr><td>Jonathan Bree</td><td>Cloak and Dagger</td><td>You know the drill. 1x15 minute song. 2 x 7.5 minute songs. 3 x 5 minute songs. 5 x 3 minute songs. 15 x 1 minute songs OR any other configuration to suit your choices. Strict MAXIMUM 15 minute per SU&L member rule applies. 🟨 & 🟥 Card penalties apply</td><td> October Session - Oct 2026's Session - Oct 2026</td></tr>
+<tr><td>Deep Purple</td><td>Highway Star (Live)</td><td>You know the drill. 1x15 minute song. 2 x 7.5 minute songs. 3 x 5 minute songs. 5 x 3 minute songs. 15 x 1 minute songs OR any other configuration to suit your choices. Strict MAXIMUM 15 minute per SU&L member rule applies. 🟨 & 🟥 Card penalties apply</td><td> October Session - Oct 2026's Session - Oct 2026</td></tr>
+<tr><td>Wilco</td><td><a href="https://www.youtube.com/watch?v=Epbu2z3o28w">Impossible Germany</a></td><td>1. Band that came out of another earlier band</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>The Rolling Stones</td><td><a href="https://www.youtube.com/watch?v=oT5LwwEHgnc">In The Stars</a></td><td>2. Muso/ band who u really liked early albums, but disliked later albums (after direction, sound, popularity changes).</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>Yes</td><td><a href="https://www.youtube.com/watch?v=cGtjr-U5bT4">Soon</a></td><td>3. A favourite album that u have tried to impress on children, siblings, or partner but failed miserably.</td><td> Chris's Session - Sept 2026</td></tr>
 <tr><td>Eric Burdon and War</td><td><a href="https://www.youtube.com/watch?v=4-Xs7NK-7B8">Spill the Wine</a></td><td>Track 1 - Food</td><td> Martin's Session - Aug 2026</td></tr>
 <tr><td>Cibo Matto</td><td><a href="https://www.youtube.com/watch?v=EN9auBn6Jys">Sugar Water</a></td><td>Track 2 - Drink</td><td> Martin's Session - Aug 2026</td></tr>
 <tr><td>Thin Lizzy</td><td><a href="https://www.youtube.com/watch?v=Q61q458T92w">Cowboy Song</a></td><td>Track 1 - Opening Sequence</td><td> Bruce's Session - Jul 2026</td></tr>

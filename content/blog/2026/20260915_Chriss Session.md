@@ -6,7 +6,7 @@ image: "/images/post/6e5d7f3e082aea45147b36ec9d1dce1f.jpg"
 date: 2026-09-15T00:00:00.0000000
 draft: false
 author: "Nathan"
-tags: ["chrisssession","thebeatles","therollingstones","themagneticfields","wilco","crosby","yes","stills","nashandyoung","sonvolt","pavement","joehenry","catstevens","jonathanwilson","hottuna","mikeoldfield","ub40","mudvayne","benharper","amyallison","atomichabitz","themarcuskingband","jerrygarciaanddavidgrisman"]
+tags: ["chrisssession","thebeatles","therollingstones","themagneticfields","wilco","crosby","yes","stills","nashandyoung","sonvolt","pavement","joehenry","catstevens","jonathanwilson","hottuna","mikeoldfield","ub40","mudvayne","benharper","amyallison","atomichabitz","themarcuskingband","jerrygarciaanddavidgrisman","youtube"]
 categories: ["Gatherings"]
 ---
 

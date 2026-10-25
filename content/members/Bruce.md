@@ -2,21 +2,24 @@
 title: "Bruce's Selections"
 description: "Bruce's track selections over the years"
 summary: "Bruce's track selections over the years"
-date: 2026-09-16
+date: 2026-10-26
 image:  "/images/members/Bruce.jpg"
 draft: false
 tags: ["bruce"]
 categories: ["members"]
 ---
 ## All Bruce's Shut Up & Listen Selections over the years
-### 363 tracks in total
+### 366 tracks in total
 <p align="center">{{% image src="/images/members/Bruce.jpg" %}}</p>
 Bruce's Top 5 most played artists are: Sarah Jarosz (6 plays), John Butler Trio (6 plays), The Chills (6 plays), John Martyn (5 plays) and Mazzy Star (5 plays).
  <table>
 <thead><tr><th>Artist</th><th>Title</th><th>Theme</th><th>Session</th></tr></thead><tbody>
-<tr><td>Son Volt</td><td>Caryatid Easy</td><td>1. Band that came out of another earlier band</td><td> Chris's Session - Sept 2026</td></tr>
-<tr><td>UB40</td><td>Food For Thought</td><td>2. Muso/ band who u really liked early albums, but disliked later albums (after direction, sound, popularity changes).</td><td> Chris's Session - Sept 2026</td></tr>
-<tr><td>Mike Oldfield</td><td>Ommadawn, Pt. 2 / On Horseback (2010 Mix)</td><td>3. A favourite album that u have tried to impress on children, siblings, or partner but failed miserably.</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>Billy Strings</td><td>Burn the Other End</td><td>You know the drill. 1x15 minute song. 2 x 7.5 minute songs. 3 x 5 minute songs. 5 x 3 minute songs. 15 x 1 minute songs OR any other configuration to suit your choices. Strict MAXIMUM 15 minute per SU&L member rule applies. 🟨 & 🟥 Card penalties apply</td><td> October Session - Oct 2026's Session - Oct 2026</td></tr>
+<tr><td>The Tubs</td><td>Illusion pt. II</td><td>You know the drill. 1x15 minute song. 2 x 7.5 minute songs. 3 x 5 minute songs. 5 x 3 minute songs. 15 x 1 minute songs OR any other configuration to suit your choices. Strict MAXIMUM 15 minute per SU&L member rule applies. 🟨 & 🟥 Card penalties apply</td><td> October Session - Oct 2026's Session - Oct 2026</td></tr>
+<tr><td>A.A. Bondy</td><td>The Twist</td><td>You know the drill. 1x15 minute song. 2 x 7.5 minute songs. 3 x 5 minute songs. 5 x 3 minute songs. 15 x 1 minute songs OR any other configuration to suit your choices. Strict MAXIMUM 15 minute per SU&L member rule applies. 🟨 & 🟥 Card penalties apply</td><td> October Session - Oct 2026's Session - Oct 2026</td></tr>
+<tr><td>Son Volt</td><td><a href="https://www.youtube.com/watch?v=VlpQ5iLgNJk">Caryatid Easy</a></td><td>1. Band that came out of another earlier band</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>UB40</td><td><a href="https://www.youtube.com/watch?v=mOBZ6ygWk7I">Food For Thought</a></td><td>2. Muso/ band who u really liked early albums, but disliked later albums (after direction, sound, popularity changes).</td><td> Chris's Session - Sept 2026</td></tr>
+<tr><td>Mike Oldfield</td><td><a href="https://www.youtube.com/watch?v=ICqMjrwHDhs">Ommadawn, Pt. 2 / On Horseback (2010 Mix)</a></td><td>3. A favourite album that u have tried to impress on children, siblings, or partner but failed miserably.</td><td> Chris's Session - Sept 2026</td></tr>
 <tr><td>Fiona Apple</td><td><a href="https://www.youtube.com/watch?v=FFOzayDpWoI">Criminal</a></td><td>Track 1 - Food</td><td> Martin's Session - Aug 2026</td></tr>
 <tr><td>Sean Rowe</td><td><a href="https://www.youtube.com/watch?v=tTCdzr6q2mE">Honey in the Morning</a></td><td>Track 2 - Drink</td><td> Martin's Session - Aug 2026</td></tr>
 <tr><td>The Doors</td><td><a href="https://www.youtube.com/watch?v=VUI-ELCdjxo">Waiting For The Sun</a></td><td>Track 1 - Opening Sequence</td><td> Bruce's Session - Jul 2026</td></tr>
