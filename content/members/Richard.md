@@ -2,22 +2,25 @@
 title: "Richard's Selections"
 description: "Richard's track selections over the years"
 summary: "Richard's track selections over the years"
-date: 2026-10-26
+date: 2026-11-22
 image:  "/images/members/Richard.jpg"
 draft: false
 tags: ["richard"]
 categories: ["members"]
 ---
 ## All Richard's Shut Up & Listen Selections over the years
-### 388 tracks in total
+### 391 tracks in total
 <p align="center">{{% image src="/images/members/Richard.jpg" %}}</p>
-Richard's Top 5 most played artists are: Frank Zappa (14 plays), The Beatles (14 plays), Bruce Springsteen (14 plays), James Taylor (10 plays) and Led Zeppelin (10 plays).
+Richard's Top 5 most played artists are: Frank Zappa (15 plays), The Beatles (14 plays), Bruce Springsteen (14 plays), James Taylor (10 plays) and Led Zeppelin (10 plays).
  <table>
 <thead><tr><th>Artist</th><th>Title</th><th>Theme</th><th>Session</th></tr></thead><tbody>
-<tr><td>Nashville Cast</td><td>What If I Was Willing (feat. Chris Carmack)</td><td>You know the drill. 1x15 minute song. 2 x 7.5 minute songs. 3 x 5 minute songs. 5 x 3 minute songs. 15 x 1 minute songs OR any other configuration to suit your choices. Strict MAXIMUM 15 minute per SU&L member rule applies. 🟨 & 🟥 Card penalties apply</td><td> October Session - Oct 2026's Session - Oct 2026</td></tr>
-<tr><td>Kacey Musgraves</td><td>Abilene</td><td>You know the drill. 1x15 minute song. 2 x 7.5 minute songs. 3 x 5 minute songs. 5 x 3 minute songs. 15 x 1 minute songs OR any other configuration to suit your choices. Strict MAXIMUM 15 minute per SU&L member rule applies. 🟨 & 🟥 Card penalties apply</td><td> October Session - Oct 2026's Session - Oct 2026</td></tr>
-<tr><td>Ringo Starr</td><td>Look Up (feat. Molly Tuttle)</td><td>You know the drill. 1x15 minute song. 2 x 7.5 minute songs. 3 x 5 minute songs. 5 x 3 minute songs. 15 x 1 minute songs OR any other configuration to suit your choices. Strict MAXIMUM 15 minute per SU&L member rule applies. 🟨 & 🟥 Card penalties apply</td><td> October Session - Oct 2026's Session - Oct 2026</td></tr>
-<tr><td>Kacey Musgraves</td><td>Loneliest Girl</td><td>You know the drill. 1x15 minute song. 2 x 7.5 minute songs. 3 x 5 minute songs. 5 x 3 minute songs. 15 x 1 minute songs OR any other configuration to suit your choices. Strict MAXIMUM 15 minute per SU&L member rule applies. 🟨 & 🟥 Card penalties apply</td><td> October Session - Oct 2026's Session - Oct 2026</td></tr>
+<tr><td>Borderline</td><td>Breakdown</td><td>Theme 1: Discovery of 2026 - A track from any era but highlights one of your favourite finds of 2026.</td><td> David's Session - Nov 2026</td></tr>
+<tr><td>Frank Zappa</td><td>Lucille Has Messed My Mind Up</td><td>Theme 2: Better Than The Original - A live or demo track that's better than the original. (No longer than 7 minutes please).</td><td> David's Session - Nov 2026</td></tr>
+<tr><td>Daryl Hall & John Oates</td><td>Sara Smile</td><td>Theme 3: Anything Goes - Extra points if you break my speakers.</td><td> David's Session - Nov 2026</td></tr>
+<tr><td>Nashville Cast</td><td><a href="https://www.youtube.com/watch?v=HXIMHQP4yLE">What If I Was Willing (feat. Chris Carmack)</a></td><td>You know the drill. 1x15 minute song. 2 x 7.5 minute songs. 3 x 5 minute songs. 5 x 3 minute songs. 15 x 1 minute songs OR any other configuration to suit your choices. Strict MAXIMUM 15 minute per SU&L member rule applies. 🟨 & 🟥 Card penalties apply</td><td> October Session - Oct 2026's Session - Oct 2026</td></tr>
+<tr><td>Kacey Musgraves</td><td><a href="https://www.youtube.com/watch?v=XBwo4HgWkY4">Abilene</a></td><td>You know the drill. 1x15 minute song. 2 x 7.5 minute songs. 3 x 5 minute songs. 5 x 3 minute songs. 15 x 1 minute songs OR any other configuration to suit your choices. Strict MAXIMUM 15 minute per SU&L member rule applies. 🟨 & 🟥 Card penalties apply</td><td> October Session - Oct 2026's Session - Oct 2026</td></tr>
+<tr><td>Ringo Starr</td><td><a href="https://www.youtube.com/watch?v=1SyYbLRlwKI">Look Up (feat. Molly Tuttle)</a></td><td>You know the drill. 1x15 minute song. 2 x 7.5 minute songs. 3 x 5 minute songs. 5 x 3 minute songs. 15 x 1 minute songs OR any other configuration to suit your choices. Strict MAXIMUM 15 minute per SU&L member rule applies. 🟨 & 🟥 Card penalties apply</td><td> October Session - Oct 2026's Session - Oct 2026</td></tr>
+<tr><td>Kacey Musgraves</td><td><a href="https://www.youtube.com/watch?v=lQpG7gtxEpE">Loneliest Girl</a></td><td>You know the drill. 1x15 minute song. 2 x 7.5 minute songs. 3 x 5 minute songs. 5 x 3 minute songs. 15 x 1 minute songs OR any other configuration to suit your choices. Strict MAXIMUM 15 minute per SU&L member rule applies. 🟨 & 🟥 Card penalties apply</td><td> October Session - Oct 2026's Session - Oct 2026</td></tr>
 <tr><td>Crosby, Stills, Nash and Young</td><td><a href="https://www.youtube.com/watch?v=yM_VjauhBm4">Country Girl: A. Whiskey Boot Hill / B. Down, Down, Down / C. 'Country Girl' (I Think You're Pretty)</a></td><td>1. Band that came out of another earlier band</td><td> Chris's Session - Sept 2026</td></tr>
 <tr><td>Cat Stevens</td><td><a href="https://www.youtube.com/watch?v=DmAOBosGlHY">Morning Has Broken</a></td><td>2. Muso/ band who u really liked early albums, but disliked later albums (after direction, sound, popularity changes).</td><td> Chris's Session - Sept 2026</td></tr>
 <tr><td>Mudvayne</td><td><a href="https://www.youtube.com/watch?v=9nVvojfQVBY">Death Blooms</a></td><td>3. A favourite album that u have tried to impress on children, siblings, or partner but failed miserably.</td><td> Chris's Session - Sept 2026</td></tr>

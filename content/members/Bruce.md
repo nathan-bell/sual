@@ -2,21 +2,23 @@
 title: "Bruce's Selections"
 description: "Bruce's track selections over the years"
 summary: "Bruce's track selections over the years"
-date: 2026-10-26
+date: 2026-11-22
 image:  "/images/members/Bruce.jpg"
 draft: false
 tags: ["bruce"]
 categories: ["members"]
 ---
 ## All Bruce's Shut Up & Listen Selections over the years
-### 366 tracks in total
+### 368 tracks in total
 <p align="center">{{% image src="/images/members/Bruce.jpg" %}}</p>
 Bruce's Top 5 most played artists are: Sarah Jarosz (6 plays), John Butler Trio (6 plays), The Chills (6 plays), John Martyn (5 plays) and Mazzy Star (5 plays).
  <table>
 <thead><tr><th>Artist</th><th>Title</th><th>Theme</th><th>Session</th></tr></thead><tbody>
-<tr><td>Billy Strings</td><td>Burn the Other End</td><td>You know the drill. 1x15 minute song. 2 x 7.5 minute songs. 3 x 5 minute songs. 5 x 3 minute songs. 15 x 1 minute songs OR any other configuration to suit your choices. Strict MAXIMUM 15 minute per SU&L member rule applies. 🟨 & 🟥 Card penalties apply</td><td> October Session - Oct 2026's Session - Oct 2026</td></tr>
-<tr><td>The Tubs</td><td>Illusion pt. II</td><td>You know the drill. 1x15 minute song. 2 x 7.5 minute songs. 3 x 5 minute songs. 5 x 3 minute songs. 15 x 1 minute songs OR any other configuration to suit your choices. Strict MAXIMUM 15 minute per SU&L member rule applies. 🟨 & 🟥 Card penalties apply</td><td> October Session - Oct 2026's Session - Oct 2026</td></tr>
-<tr><td>A.A. Bondy</td><td>The Twist</td><td>You know the drill. 1x15 minute song. 2 x 7.5 minute songs. 3 x 5 minute songs. 5 x 3 minute songs. 15 x 1 minute songs OR any other configuration to suit your choices. Strict MAXIMUM 15 minute per SU&L member rule applies. 🟨 & 🟥 Card penalties apply</td><td> October Session - Oct 2026's Session - Oct 2026</td></tr>
+<tr><td>Sam Burton</td><td>After Days Slip Away</td><td>Theme 1: Discovery of 2026 - A track from any era but highlights one of your favourite finds of 2026.</td><td> David's Session - Nov 2026</td></tr>
+<tr><td>Massive Attack</td><td>Man Next Door</td><td>Theme 3: Anything Goes - Extra points if you break my speakers.</td><td> David's Session - Nov 2026</td></tr>
+<tr><td>Billy Strings</td><td><a href="https://www.youtube.com/watch?v=Gyp1OqCwnpE">Burn the Other End</a></td><td>You know the drill. 1x15 minute song. 2 x 7.5 minute songs. 3 x 5 minute songs. 5 x 3 minute songs. 15 x 1 minute songs OR any other configuration to suit your choices. Strict MAXIMUM 15 minute per SU&L member rule applies. 🟨 & 🟥 Card penalties apply</td><td> October Session - Oct 2026's Session - Oct 2026</td></tr>
+<tr><td>The Tubs</td><td><a href="https://www.youtube.com/watch?v=Vyb9k3Y9LDo">Illusion pt. II</a></td><td>You know the drill. 1x15 minute song. 2 x 7.5 minute songs. 3 x 5 minute songs. 5 x 3 minute songs. 15 x 1 minute songs OR any other configuration to suit your choices. Strict MAXIMUM 15 minute per SU&L member rule applies. 🟨 & 🟥 Card penalties apply</td><td> October Session - Oct 2026's Session - Oct 2026</td></tr>
+<tr><td>A.A. Bondy</td><td><a href="https://www.youtube.com/watch?v=Gr_QBKsQn24">The Twist</a></td><td>You know the drill. 1x15 minute song. 2 x 7.5 minute songs. 3 x 5 minute songs. 5 x 3 minute songs. 15 x 1 minute songs OR any other configuration to suit your choices. Strict MAXIMUM 15 minute per SU&L member rule applies. 🟨 & 🟥 Card penalties apply</td><td> October Session - Oct 2026's Session - Oct 2026</td></tr>
 <tr><td>Son Volt</td><td><a href="https://www.youtube.com/watch?v=VlpQ5iLgNJk">Caryatid Easy</a></td><td>1. Band that came out of another earlier band</td><td> Chris's Session - Sept 2026</td></tr>
 <tr><td>UB40</td><td><a href="https://www.youtube.com/watch?v=mOBZ6ygWk7I">Food For Thought</a></td><td>2. Muso/ band who u really liked early albums, but disliked later albums (after direction, sound, popularity changes).</td><td> Chris's Session - Sept 2026</td></tr>
 <tr><td>Mike Oldfield</td><td><a href="https://www.youtube.com/watch?v=ICqMjrwHDhs">Ommadawn, Pt. 2 / On Horseback (2010 Mix)</a></td><td>3. A favourite album that u have tried to impress on children, siblings, or partner but failed miserably.</td><td> Chris's Session - Sept 2026</td></tr>

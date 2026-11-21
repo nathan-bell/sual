@@ -6,7 +6,7 @@ image: "/images/post/red_card.png"
 date: 2026-10-23T00:00:00.0000000
 draft: false
 author: "Nathan"
-tags: ["richardssession","steelydan","kaceymusgraves","mercuryrev","deeppurple","thewhitestripes","aabondy","katebush","linkinpark","drdog","philbroadhurst","thetubs","yungblud","ringostarr","paulcocker","alanjackson","billystrings","olivernelson","jonathanbree","nashvillecast","yehudimenuhin","hayleywilliams","ezracollectiveandlilaiké","gillianwelchanddavidrawlings","cameratalysygstaadandalbertolysy"]
+tags: ["richardssession","steelydan","kaceymusgraves","mercuryrev","deeppurple","thewhitestripes","aabondy","katebush","linkinpark","drdog","philbroadhurst","thetubs","yungblud","ringostarr","paulcocker","alanjackson","billystrings","olivernelson","jonathanbree","nashvillecast","yehudimenuhin","hayleywilliams","ezracollectiveandlilaiké","gillianwelchanddavidrawlings","cameratalysygstaadandalbertolysy","youtube"]
 categories: ["Gatherings"]
 ---
 
