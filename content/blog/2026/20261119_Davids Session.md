@@ -1,7 +1,7 @@
 ---
 title: "David's Session - Nov 2026"
-description: "We shared sotries of bike accidents old and new and our favourite finds of 2026.  We made the case for live takes that beat the studio, and then did our best to break David's speakers."
-summary: "We shared sotries of bike accidents old and new and our favourite finds of 2026.  We made the case for live takes that beat the studio, and then did our best to break David's speakers."
+description: "We shared stories of bike accidents old and new and our favourite finds of 2026.  We made the case for live takes that beat the studio, and then did our best to break David's speakers."
+summary: "We shared stories of bike accidents old and new and our favourite finds of 2026.  We made the case for live takes that beat the studio, and then did our best to break David's speakers."
 image: "/images/post/WOF_MainTitle_Layerd_HD__1.png"
 date: 2026-11-19T00:00:00.0000000
 draft: false
@@ -9,7 +9,7 @@ author: "Nathan"
 tags: ["davidssession","buddymiller","leenalchi","samburton","borderline","rycooderandmanuelgalban","rodneycrowell","swans","raemorris","portishead","steveearleandthedukes","dianakrall","macdemarco","uncletupelo","thejimihendrixexperience","frankzappa","shapeshifter","crumb","massiveattack","boardsofcanada","lambchop","louiscole","darylhallandjohnoates"]
 categories: ["Gatherings"]
 ---
-> We shared sotries of bike accidents old and new and our favourite finds of 2026.  We made the case for live takes that beat the studio, and then did our best to break David's speakers.
+> We shared stories of bike accidents old and new and our favourite finds of 2026.  We made the case for live takes that beat the studio, and then did our best to break David's speakers.
 
 ##### Theme 1: Discovery of 2026 - A track from any era but highlights one of your favourite finds of 2026.
 - **Buddy Miller** - _"Don't Tell Me"_ (Chris) [youtube](https://www.youtube.com/watch?v=yRIWuesCYfU)
