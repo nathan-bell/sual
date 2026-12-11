@@ -2,23 +2,26 @@
 title: "Nathan's Selections"
 description: "Nathan's track selections over the years"
 summary: "Nathan's track selections over the years"
-date: 2026-11-22
+date: 2026-12-11
 image:  "/images/members/Nathan.jpg"
 draft: false
 tags: ["nathan"]
 categories: ["members"]
 ---
 ## All Nathan's Shut Up & Listen Selections over the years
-### 386 tracks in total
+### 389 tracks in total
 <p align="center">{{% image src="/images/members/Nathan.jpg" %}}</p>
-Nathan's Top 5 most played artists are: The Magnetic Fields (13 plays), Ween (9 plays), Nick Cave (7 plays), Tom Waits (7 plays) and Neil Young (6 plays).
+Nathan's Top 5 most played artists are: The Magnetic Fields (13 plays), Ween (9 plays), Neil Young (7 plays), Nick Cave (7 plays) and Tom Waits (7 plays).
  <table>
 <thead><tr><th>Artist</th><th>Title</th><th>Theme</th><th>Session</th></tr></thead><tbody>
-<tr><td>Swans</td><td>New Mind</td><td>Theme 1: Discovery of 2026 - A track from any era but highlights one of your favourite finds of 2026.</td><td> David's Session - Nov 2026</td></tr>
-<tr><td>Uncle Tupelo</td><td>Whiskey Bottle (Live Acoustic Version)</td><td>Theme 2: Better Than The Original - A live or demo track that's better than the original. (No longer than 7 minutes please).</td><td> David's Session - Nov 2026</td></tr>
-<tr><td>Lambchop</td><td>Is a Woman</td><td>Theme 3: Anything Goes - Extra points if you break my speakers.</td><td> David's Session - Nov 2026</td></tr>
-<tr><td>Dr. Dog</td><td><a href="https://www.youtube.com/watch?v=9dUbx7DPywE">We All Belong</a></td><td>You know the drill. 1x15 minute song. 2 x 7.5 minute songs. 3 x 5 minute songs. 5 x 3 minute songs. 15 x 1 minute songs OR any other configuration to suit your choices. Strict MAXIMUM 15 minute per SU&L member rule applies. 🟨 & 🟥 Card penalties apply</td><td> October Session - Oct 2026's Session - Oct 2026</td></tr>
-<tr><td>Mercury Rev</td><td><a href="https://www.youtube.com/watch?v=I7-UD3J8Sg4">Hercules</a></td><td>You know the drill. 1x15 minute song. 2 x 7.5 minute songs. 3 x 5 minute songs. 5 x 3 minute songs. 15 x 1 minute songs OR any other configuration to suit your choices. Strict MAXIMUM 15 minute per SU&L member rule applies. 🟨 & 🟥 Card penalties apply</td><td> October Session - Oct 2026's Session - Oct 2026</td></tr>
+<tr><td>Arab Strap</td><td>Fighting for You</td><td>🎁 Gifts for David</td><td> Nathan's Session - Dec 2026</td></tr>
+<tr><td>Neil Young</td><td>Guitar Solo 6</td><td>🎁 Gifts for Nick</td><td> Nathan's Session - Dec 2026</td></tr>
+<tr><td>Charles Mingus</td><td>Boogie Stop Shuffle</td><td>🎁 Gifts for Chris</td><td> Nathan's Session - Dec 2026</td></tr>
+<tr><td>Swans</td><td><a href="https://www.youtube.com/watch?v=tCo1P8wJ2Ds">New Mind</a></td><td>Theme 1: Discovery of 2026 - A track from any era but highlights one of your favourite finds of 2026.</td><td> David's Session - Nov 2026</td></tr>
+<tr><td>Uncle Tupelo</td><td><a href="https://www.youtube.com/watch?v=C6-aG3tPtcU">Whiskey Bottle (Live Acoustic Version)</a></td><td>Theme 2: Better Than The Original - A live or demo track that's better than the original. (No longer than 7 minutes please).</td><td> David's Session - Nov 2026</td></tr>
+<tr><td>Lambchop</td><td><a href="https://www.youtube.com/watch?v=5jfaqxcuebs">Is a Woman</a></td><td>Theme 3: Anything Goes - Extra points if you break my speakers.</td><td> David's Session - Nov 2026</td></tr>
+<tr><td>Dr. Dog</td><td><a href="https://www.youtube.com/watch?v=9dUbx7DPywE">We All Belong</a></td><td>You know the drill. 1x15 minute song. 2 x 7.5 minute songs. 3 x 5 minute songs. 5 x 3 minute songs. 15 x 1 minute songs OR any other configuration to suit your choices. Strict MAXIMUM 15 minute per SU&L member rule applies. 🟨 & 🟥 Card penalties apply</td><td> Richard's Session - Oct 2026</td></tr>
+<tr><td>Mercury Rev</td><td><a href="https://www.youtube.com/watch?v=I7-UD3J8Sg4">Hercules</a></td><td>You know the drill. 1x15 minute song. 2 x 7.5 minute songs. 3 x 5 minute songs. 5 x 3 minute songs. 15 x 1 minute songs OR any other configuration to suit your choices. Strict MAXIMUM 15 minute per SU&L member rule applies. 🟨 & 🟥 Card penalties apply</td><td> Richard's Session - Oct 2026</td></tr>
 <tr><td>Pavement</td><td><a href="https://www.youtube.com/watch?v=_HvQnuQsYak">Grave Architecture</a></td><td>1. Band that came out of another earlier band</td><td> Chris's Session - Sept 2026</td></tr>
 <tr><td>Ben Harper</td><td><a href="https://www.youtube.com/watch?v=CD6XeLu7f4Q">Don't Take That Attitude to Your Grave</a></td><td>2. Muso/ band who u really liked early albums, but disliked later albums (after direction, sound, popularity changes).</td><td> Chris's Session - Sept 2026</td></tr>
 <tr><td>The Magnetic Fields</td><td><a href="https://www.youtube.com/watch?v=Rklop4tLnOU">Is This What They Used to Call Love</a></td><td>3. A favourite album that u have tried to impress on children, siblings, or partner but failed miserably.</td><td> Chris's Session - Sept 2026</td></tr>

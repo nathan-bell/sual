@@ -1,5 +1,5 @@
 ---
-title: "October Session - Oct 2026"
+title: "Richard's Session - Oct 2026"
 description: "We toasted our absent brother, and enjoyed a night that spanned classical music, nashville, indie and hard rock."
 summary: "We toasted our absent brother, and enjoyed a night that spanned classical music, nashville, indie and hard rock."
 image: "/images/post/red_card.png"

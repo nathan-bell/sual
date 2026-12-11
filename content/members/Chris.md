@@ -2,24 +2,27 @@
 title: "Chris's Selections"
 description: "Chris's track selections over the years"
 summary: "Chris's track selections over the years"
-date: 2026-11-22
+date: 2026-12-11
 image:  "/images/members/Chris.jpg"
 draft: false
 tags: ["chris"]
 categories: ["members"]
 ---
 ## All Chris's Shut Up & Listen Selections over the years
-### 389 tracks in total
+### 392 tracks in total
 <p align="center">{{% image src="/images/members/Chris.jpg" %}}</p>
 Chris's Top 5 most played artists are: Boz Scaggs (7 plays), Jimi Hendrix (6 plays), John Hiatt (6 plays), Joni Mitchell (5 plays) and Eilen Jewell (5 plays).
  <table>
 <thead><tr><th>Artist</th><th>Title</th><th>Theme</th><th>Session</th></tr></thead><tbody>
-<tr><td>Buddy Miller</td><td>Don't Tell Me</td><td>Theme 1: Discovery of 2026 - A track from any era but highlights one of your favourite finds of 2026.</td><td> David's Session - Nov 2026</td></tr>
-<tr><td>The Jimi Hendrix Experience</td><td>Star Spangled Banner</td><td>Theme 2: Better Than The Original - A live or demo track that's better than the original. (No longer than 7 minutes please).</td><td> David's Session - Nov 2026</td></tr>
-<tr><td>Shapeshifter</td><td>Heat of the Moment (feat. Kye)</td><td>Theme 3: Anything Goes - Extra points if you break my speakers.</td><td> David's Session - Nov 2026</td></tr>
-<tr><td>Oliver Nelson</td><td><a href="https://www.youtube.com/watch?v=ICFAw8_ZoEU">Teenie's Blues</a></td><td>You know the drill. 1x15 minute song. 2 x 7.5 minute songs. 3 x 5 minute songs. 5 x 3 minute songs. 15 x 1 minute songs OR any other configuration to suit your choices. Strict MAXIMUM 15 minute per SU&L member rule applies. 🟨 & 🟥 Card penalties apply</td><td> October Session - Oct 2026's Session - Oct 2026</td></tr>
-<tr><td>The White Stripes</td><td><a href="https://www.youtube.com/watch?v=lgpR_JYX2D0">The Nurse</a></td><td>You know the drill. 1x15 minute song. 2 x 7.5 minute songs. 3 x 5 minute songs. 5 x 3 minute songs. 15 x 1 minute songs OR any other configuration to suit your choices. Strict MAXIMUM 15 minute per SU&L member rule applies. 🟨 & 🟥 Card penalties apply</td><td> October Session - Oct 2026's Session - Oct 2026</td></tr>
-<tr><td>Paul Cocker, Yehudi Menuhin, Camerata Lysy Gstaad & Alberto Lysy</td><td><a href="https://www.youtube.com/watch?v=QJu2J46YfTc&t=224s">The Four Seasons, Concerto No. 1 in E (La primavera / Spring) RV269 (Op. 8 No. 1): II. Largo</a></td><td>You know the drill. 1x15 minute song. 2 x 7.5 minute songs. 3 x 5 minute songs. 5 x 3 minute songs. 15 x 1 minute songs OR any other configuration to suit your choices. Strict MAXIMUM 15 minute per SU&L member rule applies. 🟨 & 🟥 Card penalties apply</td><td> October Session - Oct 2026's Session - Oct 2026</td></tr>
+<tr><td>R.E.M.</td><td>Undertow</td><td>🎁 Gifts for Bruce</td><td> Nathan's Session - Dec 2026</td></tr>
+<tr><td>Bob Dylan</td><td>What Was It You Wanted</td><td>🎁 Gifts for Nick</td><td> Nathan's Session - Dec 2026</td></tr>
+<tr><td>Geoff Muldaur</td><td>I Believe I'll Go Back Home</td><td>🎁 Gifts for Martin</td><td> Nathan's Session - Dec 2026</td></tr>
+<tr><td>Buddy Miller</td><td><a href="https://www.youtube.com/watch?v=yRIWuesCYfU">Don't Tell Me</a></td><td>Theme 1: Discovery of 2026 - A track from any era but highlights one of your favourite finds of 2026.</td><td> David's Session - Nov 2026</td></tr>
+<tr><td>The Jimi Hendrix Experience</td><td><a href="https://www.youtube.com/watch?v=O1a83bQJIVo">Star Spangled Banner</a></td><td>Theme 2: Better Than The Original - A live or demo track that's better than the original. (No longer than 7 minutes please).</td><td> David's Session - Nov 2026</td></tr>
+<tr><td>Shapeshifter</td><td><a href="https://www.youtube.com/watch?v=f0fRp34Nflc">Heat of the Moment (feat. Kye)</a></td><td>Theme 3: Anything Goes - Extra points if you break my speakers.</td><td> David's Session - Nov 2026</td></tr>
+<tr><td>Oliver Nelson</td><td><a href="https://www.youtube.com/watch?v=ICFAw8_ZoEU">Teenie's Blues</a></td><td>You know the drill. 1x15 minute song. 2 x 7.5 minute songs. 3 x 5 minute songs. 5 x 3 minute songs. 15 x 1 minute songs OR any other configuration to suit your choices. Strict MAXIMUM 15 minute per SU&L member rule applies. 🟨 & 🟥 Card penalties apply</td><td> Richard's Session - Oct 2026</td></tr>
+<tr><td>The White Stripes</td><td><a href="https://www.youtube.com/watch?v=lgpR_JYX2D0">The Nurse</a></td><td>You know the drill. 1x15 minute song. 2 x 7.5 minute songs. 3 x 5 minute songs. 5 x 3 minute songs. 15 x 1 minute songs OR any other configuration to suit your choices. Strict MAXIMUM 15 minute per SU&L member rule applies. 🟨 & 🟥 Card penalties apply</td><td> Richard's Session - Oct 2026</td></tr>
+<tr><td>Paul Cocker, Yehudi Menuhin, Camerata Lysy Gstaad & Alberto Lysy</td><td><a href="https://www.youtube.com/watch?v=QJu2J46YfTc&t=224s">The Four Seasons, Concerto No. 1 in E (La primavera / Spring) RV269 (Op. 8 No. 1): II. Largo</a></td><td>You know the drill. 1x15 minute song. 2 x 7.5 minute songs. 3 x 5 minute songs. 5 x 3 minute songs. 15 x 1 minute songs OR any other configuration to suit your choices. Strict MAXIMUM 15 minute per SU&L member rule applies. 🟨 & 🟥 Card penalties apply</td><td> Richard's Session - Oct 2026</td></tr>
 <tr><td>Hot Tuna</td><td><a href="https://www.youtube.com/watch?v=8DkAvmqj8AY">Water Song</a></td><td>1. Band that came out of another earlier band</td><td> Chris's Session - Sept 2026</td></tr>
 <tr><td>Jonathan Wilson</td><td><a href="https://www.youtube.com/watch?v=-hYiY1vOOVw">Desert Raven</a></td><td>2. Muso/ band who u really liked early albums, but disliked later albums (after direction, sound, popularity changes).</td><td> Chris's Session - Sept 2026</td></tr>
 <tr><td>Joe Henry</td><td><a href="https://www.youtube.com/watch?v=IdTFtr08iwQ">Flag</a></td><td>3. A favourite album that u have tried to impress on children, siblings, or partner but failed miserably.</td><td> Chris's Session - Sept 2026</td></tr>

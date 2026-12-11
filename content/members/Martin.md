@@ -2,21 +2,24 @@
 title: "Martin's Selections"
 description: "Martin's track selections over the years"
 summary: "Martin's track selections over the years"
-date: 2026-11-22
+date: 2026-12-11
 image:  "/images/members/Martin.jpg"
 draft: false
 tags: ["martin"]
 categories: ["members"]
 ---
 ## All Martin's Shut Up & Listen Selections over the years
-### 384 tracks in total
+### 387 tracks in total
 <p align="center">{{% image src="/images/members/Martin.jpg" %}}</p>
 Martin's Top 5 most played artists are: Steely Dan (13 plays), Scott Walker (7 plays), The Time Jumpers (7 plays), Mose Allison (6 plays) and Joe Jackson (5 plays).
  <table>
 <thead><tr><th>Artist</th><th>Title</th><th>Theme</th><th>Session</th></tr></thead><tbody>
-<tr><td>Rodney Crowell</td><td>The Night's Just Right</td><td>Theme 1: Discovery of 2026 - A track from any era but highlights one of your favourite finds of 2026.</td><td> David's Session - Nov 2026</td></tr>
-<tr><td>Marcus King</td><td>On and on</td><td>Theme 2: Better Than The Original - A live or demo track that's better than the original. (No longer than 7 minutes please).</td><td> David's Session - Nov 2026</td></tr>
-<tr><td>Louis Cole</td><td>Quality Over Opinion</td><td>Theme 3: Anything Goes - Extra points if you break my speakers.</td><td> David's Session - Nov 2026</td></tr>
+<tr><td>Hayward & Parsons</td><td>Scarborough Fair</td><td>🎁 Gifts for Bruce</td><td> Nathan's Session - Dec 2026</td></tr>
+<tr><td>Miles Davis</td><td>Générique</td><td>🎁 Gifts for Chris</td><td> Nathan's Session - Dec 2026</td></tr>
+<tr><td>Derek Bailey</td><td>Track 2</td><td>🎁 Gifts for Nathan</td><td> Nathan's Session - Dec 2026</td></tr>
+<tr><td>Rodney Crowell</td><td><a href="https://www.youtube.com/watch?v=6vqK3sHREGc">The Night's Just Right</a></td><td>Theme 1: Discovery of 2026 - A track from any era but highlights one of your favourite finds of 2026.</td><td> David's Session - Nov 2026</td></tr>
+<tr><td>Marcus King</td><td><a href="https://www.youtube.com/watch?v=E3Ju9YVTOSI">On and on</a></td><td>Theme 2: Better Than The Original - A live or demo track that's better than the original. (No longer than 7 minutes please).</td><td> David's Session - Nov 2026</td></tr>
+<tr><td>Louis Cole</td><td><a href="https://www.youtube.com/watch?v=2SQ7Fi6SnO0">Quality Over Opinion</a></td><td>Theme 3: Anything Goes - Extra points if you break my speakers.</td><td> David's Session - Nov 2026</td></tr>
 <tr><td>Atomic Habitz</td><td><a href="https://www.youtube.com/watch?v=69NWSgq7vuU">Red Hot Momma</a></td><td>1. Band that came out of another earlier band</td><td> Chris's Session - Sept 2026</td></tr>
 <tr><td>The Beatles</td><td><a href="https://www.youtube.com/watch?v=a396v8kuViw">Doctor Robert</a></td><td>2. Muso/ band who u really liked early albums, but disliked later albums (after direction, sound, popularity changes).</td><td> Chris's Session - Sept 2026</td></tr>
 <tr><td>The Marcus King Band</td><td><a href="https://www.youtube.com/watch?v=Bm0uZ2r972U">No Decency</a></td><td>3. A favourite album that u have tried to impress on children, siblings, or partner but failed miserably.</td><td> Chris's Session - Sept 2026</td></tr>
